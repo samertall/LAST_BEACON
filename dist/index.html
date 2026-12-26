@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0a1013"><title>Last Beacon · Ashes of the Signal</title><link rel="stylesheet" href="style.css"><link rel="preload" as="image" href="assets/old-city.jpg"></head>
+<body><main id="stage">
+<canvas id="world"></canvas>
+<section id="home">
+<div class="art"></div><div class="wash"></div><canvas id="weather"></canvas>
+<div class="utilities"><button id="audio" aria-label="Toggle sound" data-i="volume-x"></button><button id="screen" aria-label="Fullscreen" data-i="maximize"></button></div>
+<div id="menu">
+<div class="mast"><i data-i="radio-tower"></i><span></span>MERIDIAN<span></span></div>
+<h1>LAST<br>BEACON</h1><div class="sub">ASHES OF THE SIGNAL</div>
+<nav><button class="main" id="start"><i data-i="play"></i><span>Start game</span><i data-i="chevron-right"></i></button><button id="new" hidden><i data-i="rotate-ccw"></i>New game</button><button id="guide"><i data-i="book-open"></i>Field guide</button><button id="prefs"><i data-i="settings-2"></i>Settings</button></nav>
+</div>
+<div class="foot"><span><i data-i="radio"></i> STATION NINE</span><span class="line"></span><span class="freq">FM &nbsp; 91.9 &nbsp; MHz</span></div>
+</section>
+<section id="hud" hidden>
+<div id="health"></div><div id="mission"><div><i data-i="radio-tower"></i> THE FIRST SPARK</div><span id="goal"></span></div>
+<div id="radar"><canvas id="map" width="300" height="300"></canvas><span id="zone"></span></div>
+<div id="tools"><button id="pause" aria-label="Pause" data-i="pause"></button></div>
+<button id="target" aria-label="Navigate to objective"></button><div id="sound"><i data-i="volume-2"></i><b><u id="noise"></u></b><span id="soundlevel">Quiet</span></div><div id="alert"></div>
+<div id="stick"><div></div></div>
+<div id="bar"></div><button id="use" hidden></button><div id="damage"></div>
+</section>
+<div id="toast" role="status"></div><dialog id="panel"></dialog></main>
+<script src="core.js"></script><script src="game.js"></script></body></html>

@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "CH-001",
+    "name": "Samer",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M02",
+    "name": "Rescue Hatchet",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-002",
+    "name": "Rook",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M03",
+    "name": "Field Machete",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-003",
+    "name": "Dr. Leila Kareem",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M04",
+    "name": "Scrap Hammer",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-004",
+    "name": "Noura Haddad",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M05",
+    "name": "Shock Staff",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-005",
+    "name": "Omar Faris",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M06",
+    "name": "Shield Bash",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-006",
+    "name": "Yazan Saleh",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R01",
+    "name": "Field Pistol",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-007",
+    "name": "Hana Nasser",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R02",
+    "name": "Scout Carbine",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CH-008",
+    "name": "Idris Khalil",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R03",
+    "name": "Pump Shotgun",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-001",
+    "name": "Drifter",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R04",
+    "name": "Marksman Carbine",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-002",
+    "name": "Runner",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R05",
+    "name": "Signal Flare Gun",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-003",
+    "name": "Echoer",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-R06",
+    "name": "Nailer Launcher",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-004",
+    "name": "Sporebound",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T01",
+    "name": "Noise Can",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-005",
+    "name": "Bulwark",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T02",
+    "name": "Light Beacon",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-006",
+    "name": "Lantern Host",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T03",
+    "name": "Foam Barricade",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-007",
+    "name": "Scrap Raider",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T04",
+    "name": "Smoke Charge",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EN-008",
+    "name": "Stalker",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T05",
+    "name": "Trip Alarm",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-M01",
+    "name": "Rebar Baton",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "WP-T06",
+    "name": "EMP Pulse",
+    "source_page": 59,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-001",
+    "name": "Weather shell",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-010",
+    "name": "Dog meal",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-002",
+    "name": "Field armor vest",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-011",
+    "name": "Herbal tonic",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-003",
+    "name": "Industrial helmet",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-012",
+    "name": "Emergency flare",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-004",
+    "name": "Filter mask",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-001",
+    "name": "Scrap metal",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-005",
+    "name": "Trail boots",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-002",
+    "name": "Recovered wood",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-006",
+    "name": "Harness upgrade",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-003",
+    "name": "Fiber bundle",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-007",
+    "name": "Insulated gloves",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-004",
+    "name": "Circuit board",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-008",
+    "name": "Survey backpack",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-005",
+    "name": "Copper wire",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-009",
+    "name": "Signal cloak",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-006",
+    "name": "Battery core",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "GE-010",
+    "name": "Reflective patch",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-007",
+    "name": "Adhesive resin",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-001",
+    "name": "Hand flashlight",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-008",
+    "name": "Clean fabric",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-002",
+    "name": "Signal scanner",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-009",
+    "name": "Filter element",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-003",
+    "name": "Field radio",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-010",
+    "name": "Machine bearings",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-004",
+    "name": "Binoculars",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-011",
+    "name": "Medicinal herbs",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-005",
+    "name": "Repair kit",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-012",
+    "name": "Seeds",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-006",
+    "name": "Water purifier",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-013",
+    "name": "Fuel canister",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-007",
+    "name": "Grapple line",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-014",
+    "name": "Signal crystal",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-008",
+    "name": "Portable lamp",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-015",
+    "name": "Reclaimed glass",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-009",
+    "name": "Map marker",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RS-016",
+    "name": "High-grade alloy",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "TL-010",
+    "name": "Rook whistle",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-001",
+    "name": "Bandage",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-001",
+    "name": "Clean water",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-002",
+    "name": "Repair Kit",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-002",
+    "name": "Canned food",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-003",
+    "name": "Portable Lamp",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-003",
+    "name": "Dried ration",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-004",
+    "name": "Noise Can",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-004",
+    "name": "First-aid pack",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-005",
+    "name": "Filter Mask",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-005",
+    "name": "Bandage",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-006",
+    "name": "Barricade",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-006",
+    "name": "Antiseptic",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-007",
+    "name": "Signal Relay",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-007",
+    "name": "Battery cell",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-008",
+    "name": "Garden Bed",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-008",
+    "name": "Purifier tablets",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-009",
+    "name": "Ammo Pack",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "CO-009",
+    "name": "Energy snack",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "RC-010",
+    "name": "Radio Upgrade",
+    "source_page": 60,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-001",
+    "name": "Old City",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-005",
+    "name": "Collapsed pole",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-002",
+    "name": "Green Belt",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-006",
+    "name": "Dumpster",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-003",
+    "name": "Ironworks",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-007",
+    "name": "Workbench",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-004",
+    "name": "Mercy Clinic",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-008",
+    "name": "Radio console",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-005",
+    "name": "Floodplain Crossing",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-009",
+    "name": "Generator",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "EV-006",
+    "name": "Station Nine Shelter",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-010",
+    "name": "Medical cabinet",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-001",
+    "name": "Radio beacon",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-011",
+    "name": "Tool chest",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-002",
+    "name": "Basic wall",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-012",
+    "name": "Supply crate",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-003",
+    "name": "Reinforced wall",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-013",
+    "name": "Water barrel",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-004",
+    "name": "Guard post",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-014",
+    "name": "Fuel drum",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-005",
+    "name": "Workshop I",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-015",
+    "name": "Fence gate",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-006",
+    "name": "Workshop II",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-016",
+    "name": "Floodlight",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-007",
+    "name": "Medical corner",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-017",
+    "name": "Animal scent marker",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-008",
+    "name": "Rainwater collector",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-018",
+    "name": "Letter / journal",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-009",
+    "name": "Garden plot",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-019",
+    "name": "Rooftop ladder",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-010",
+    "name": "Generator",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-020",
+    "name": "Emergency switch",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-011",
+    "name": "Storage locker",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-021",
+    "name": "Vegetation set",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-012",
+    "name": "Signal floodlight",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-022",
+    "name": "Broken glass",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-013",
+    "name": "Dog shelter",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-023",
+    "name": "Rain shelter",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-014",
+    "name": "Notice board",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-024",
+    "name": "Map kiosk",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-015",
+    "name": "Watch gate",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-001",
+    "name": "Shelter pickup",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "BL-016",
+    "name": "Salvage recycler",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-002",
+    "name": "Scout motorcycle",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-001",
+    "name": "Looted sedan",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-003",
+    "name": "Supply van",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-002",
+    "name": "Delivery van",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-004",
+    "name": "Ruined city cars",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-003",
+    "name": "Bus wreck",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-005",
+    "name": "Rescue bus",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "PR-004",
+    "name": "Street barricade",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "VH-006",
+    "name": "Floodplain skiff",
+    "source_page": 61,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-001",
+    "name": "HOME",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-006",
+    "name": "HUD feedback",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-002",
+    "name": "IN GAME",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-01",
+    "name": "PlayerController",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-003",
+    "name": "INVENTORY",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-02",
+    "name": "Vitals",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-004",
+    "name": "CRAFT",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-03",
+    "name": "Combat",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-005",
+    "name": "BASE",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-04",
+    "name": "Perception",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-006",
+    "name": "QUEST",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-05",
+    "name": "DogCompanion",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-007",
+    "name": "DOG",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-06",
+    "name": "LootInventory",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-008",
+    "name": "SETTINGS",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-07",
+    "name": "Crafting",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "UI-009",
+    "name": "PAUSE",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-08",
+    "name": "Shelter",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-001",
+    "name": "UI navigation",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-09",
+    "name": "QuestGraph",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-002",
+    "name": "Footsteps",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-10",
+    "name": "WorldStreamer",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-003",
+    "name": "Player actions",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-11",
+    "name": "SaveSystem",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-004",
+    "name": "Rook voice",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "SYS-12",
+    "name": "Telemetry",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-005",
+    "name": "Enemy voices",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-001",
+    "name": "The First Spark",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-006",
+    "name": "Weapons",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-002",
+    "name": "The Dog Knows",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-007",
+    "name": "World",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-003",
+    "name": "A Voice on Channel 9",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "AU-008",
+    "name": "Music",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-004",
+    "name": "Nightfall Test",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-001",
+    "name": "Rain & fog",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-005",
+    "name": "Copper Lines",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-002",
+    "name": "Impact feedback",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-006",
+    "name": "Silent Crossing",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-003",
+    "name": "Beacon activation",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-007",
+    "name": "The Third Voice",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-004",
+    "name": "Threat telegraph",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "Q-008",
+    "name": "Beacon Protocol",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  },
+  {
+    "id": "FX-005",
+    "name": "Dog scent pulse",
+    "source_page": 62,
+    "status": "design-listed; not production-verified"
+  }
+]

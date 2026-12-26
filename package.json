@@ -1,0 +1,1 @@
+{"name":"last-beacon","private":true,"scripts":{"build":"esbuild src/app.js --bundle --minify --outfile=dist/game.js","test":"node tests/mission.cjs && esbuild tests/route.mjs --bundle --platform=node --outfile=.routes.cjs && node .routes.cjs"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"0.28.2"}}

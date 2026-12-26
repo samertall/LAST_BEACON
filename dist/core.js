@@ -1,0 +1,18 @@
+(function(root){
+const ITEMS={scrap:'Scrap metal',wood:'Recovered wood',circuit:'Circuit board',wire:'Copper wire',battery:'Battery core',fabric:'Clean fabric',herb:'Medicinal herbs',water:'Clean water',food:'Canned food',bandage:'Bandage',lamp:'Portable lamp',relay:'Signal relay'};
+const RECIPES={bandage:{fabric:2,herb:1},lamp:{wire:2,battery:1},relay:{circuit:2,wire:3,battery:1},wall:{wood:4,scrap:2}};
+const nodes=[{id:'supplies',name:'Supply crate',x:6,z:-8,items:{scrap:2,wood:4,fabric:2,herb:1,food:1,water:1}},{id:'electronics',name:'Abandoned radio shop',x:16,z:-19,items:{circuit:2,wire:5}},{id:'scent',name:'Hidden battery cache',x:-10,z:-23,items:{battery:2},hidden:true},{id:'barrel',name:'Rainwater barrel',x:-8,z:6,items:{water:2}}];
+function fresh(){return {x:0,z:5,health:100,hunger:100,thirst:100,stamina:100,noise:0,items:{water:1,food:1,bandage:1},looted:{},revealed:false,beacon:false,wall:false,rook:{x:-1,z:6,mode:'follow'},defeat:0,mission:'The First Spark',time:0,enemies:[{x:10,z:-15,hp:48,kind:'Drifter',cool:0},{x:-5,z:-15,hp:32,kind:'Runner',cool:0},{x:3,z:-28,hp:48,kind:'Drifter',cool:0}]}}
+const dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+function count(s,k){return s.items[k]||0}
+function loot(s,id){const n=nodes.find(n=>n.id===id);if(!n||s.looted[id]||(n.hidden&&!s.revealed)||dist(s,n)>2.8)return false;for(let k in n.items)s.items[k]=count(s,k)+n.items[k];s.looted[id]=true;return true}
+function craft(s,k){let r=RECIPES[k];if(!r||dist(s,{x:4,z:5})>3||k==='wall'&&s.wall|| k==='relay'&&s.beacon||Object.entries(r).some(([i,n])=>count(s,i)<n))return false;for(let i in r)s.items[i]-=r[i];if(k==='wall')s.wall=true;else s.items[k]=count(s,k)+1;return true}
+function command(s,k){if(!['follow','stay','search','return','warn','retrieve'].includes(k))return false;s.rook.mode=k;if(k==='search'&&dist(s,nodes[2])<=20)s.revealed=true;if(k==='warn')return true;return true}
+function use(s,k){let stats={water:['thirst',40],food:['hunger',40],bandage:['health',30]};if(!stats[k]||count(s,k)<1)return false;s.items[k]--;let [a,n]=stats[k];s[a]=Math.min(100,s[a]+n);return true}
+function activate(s){if(s.beacon||dist(s,{x:-3,z:9})>3||count(s,'relay')<1||count(s,'lamp')<1)return false;s.items.relay--;s.beacon=true;s.mission='Signal restored';return true}
+function strike(s,ranged){let e=s.enemies.filter(e=>e.hp>0).sort((a,b)=>dist(s,a)-dist(s,b))[0];if(!e||dist(s,e)>(ranged?9:2.1)||s.stamina<8)return false;s.stamina-=8;s.noise=Math.min(100,s.noise+(ranged?45:12));e.hp=Math.max(0,e.hp-(ranged?34:22));if(!e.hp)s.defeat++;return true}
+function tick(s,dt,moving,sprint,crouch){s.time+=dt;s.hunger=Math.max(0,s.hunger-dt*.055);s.thirst=Math.max(0,s.thirst-dt*.085);s.stamina=Math.max(0,Math.min(100,s.stamina+(sprint&&moving?-12:9)*dt));s.noise=Math.max(0,Math.min(100,s.noise+((moving?(sprint?7:crouch?-4:1):-6))*dt));if(!s.thirst||!s.hunger)s.health=Math.max(0,s.health-dt*2);if(s.rook.mode==='search'&&!s.revealed&&dist(s,nodes[2])<20)s.revealed=true}
+function objective(s){if(s.beacon)return 'Beacon online • radio connection established';if(!s.looted.supplies)return 'Search the marked supply crate';if(!s.looted.electronics)return 'Collect circuits and wire from Old City';if(!s.revealed)return 'Command Rook to search near the battery cache';if(!s.looted.scent)return 'Retrieve the marked battery cache';if(!count(s,'lamp'))return 'Return to Station Nine and craft a lamp';if(!count(s,'relay'))return 'Craft the signal relay at the workbench';return 'Activate the beacon at Station Nine'}
+const api={ITEMS,RECIPES,nodes,fresh,dist,count,loot,craft,command,use,activate,strike,tick,objective};
+if(typeof module!=='undefined')module.exports=api;else root.Beacon=api;
+})(globalThis)

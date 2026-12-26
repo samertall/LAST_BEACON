@@ -8,7 +8,7 @@ Serve `dist/` with a static HTTP server (for example `python3 -m http.server 808
 
 ## Development
 
-Run `npm install`, `npm run build`, and `npm test`. The committed `dist/` directory is a complete production build. Vercel serves it directly.
+Run `npm install`, `npm run build`, and `npm test`. The committed `dist/` directory contains the production build. Vercel automatically builds updates on pushes to `main`.
 
 ## Status
 
